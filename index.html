@@ -1,53 +1,183 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="50 Cents From Everyone — One world, one shared idea, voluntary participation.">
 <title>50 Cents From Everyone</title>
-<meta name="description" content="فكرة عالمية تقوم على المساهمة الطوعية بنصف دولار من كل شخص.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#172b45;text-align:center}
-header{background:#102b46;color:white;padding:55px 20px}
-h1{font-size:35px;margin:10px}
-header p{font-size:20px}
-main{max-width:850px;margin:30px auto;padding:20px}
-section{background:white;padding:28px;margin:20px 0;border-radius:16px;box-shadow:0 3px 15px #0001}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#172b45}
+header{background:#102b46;color:white;text-align:center;padding:65px 20px}
+h1{font-size:clamp(30px,6vw,48px);margin:15px 0}
+header p{font-size:19px;line-height:1.7}
+nav{background:white;text-align:center;padding:16px;box-shadow:0 2px 8px #0001}
+select{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+main{max-width:900px;margin:35px auto;padding:15px}
+section{background:white;padding:30px;margin:22px 0;border-radius:16px;box-shadow:0 4px 16px #0000000d}
 h2{color:#1767a5}
-.amount{font-size:42px;font-weight:bold;color:#1767a5}
-button{background:#1767a5;color:white;border:0;border-radius:8px;padding:13px 25px;font-size:17px}
-footer{background:#102b46;color:white;padding:25px;margin-top:35px}
+.amount{font-size:52px;color:#1767a5;font-weight:bold}
+p{line-height:1.9}
+.notice{background:#fff5df;border-right:5px solid #d99a25;padding:18px;border-radius:8px}
+footer{background:#102b46;color:white;text-align:center;padding:30px}
 </style>
 </head>
 <body>
+
+<nav>
+<select id="language" onchange="changeLanguage()">
+<option value="en">English</option>
+<option value="ar">العربية</option>
+<option value="fr">Français</option>
+<option value="de">Deutsch</option>
+<option value="tr">Türkçe</option>
+<option value="es">Español</option>
+</select>
+</nav>
+
 <header>
 <h1>50 Cents From Everyone</h1>
-<p>المستقبل يبدأ بفكرة</p>
-<p>فكرة واحدة، عالم واحد، ومشاركة طوعية.</p>
+<p id="slogan">The future starts with an idea.</p>
+<p id="subtitle">One idea, one world, and voluntary participation.</p>
 </header>
+
 <main>
 <section>
 <div class="amount">50¢</div>
-<h2>نصف دولار من كل شخص</h2>
-<p>فكرة عالمية تقوم على مساهمة طوعية صغيرة، يمكن أن تصنع أثراً كبيراً عندما يجتمع الناس حول هدف إنساني مشترك.</p>
+<h2 id="title">50 Cents From Everyone</h2>
+<p id="intro">A global idea based on a voluntary contribution of 50 cents. Together, small contributions can make a big difference.</p>
 </section>
+
 <section>
-<h2>كيف تعمل الفكرة؟</h2>
-<p>كل شخص يختار بحرية إن كان يريد المشاركة بنصف دولار.</p>
-<p>المشاركة اختيارية بالكامل، ولا يوجد أي إلزام أو وعد بعائد مالي.</p>
+<h2 id="howTitle">How Does It Work?</h2>
+<p id="howText">Every person can freely decide whether to support this idea. Participation is entirely voluntary.</p>
 </section>
+
 <section>
-<h2>هدفنا</h2>
-<p>نشر الفكرة عالمياً، وبناء مبادرة شفافة تعتمد على التعاون والثقة والمشاركة الطوعية.</p>
+<h2 id="goalTitle">Our Vision</h2>
+<p id="goalText">To share a simple global idea built on cooperation, transparency, trust and solidarity.</p>
 </section>
+
 <section>
-<h2>شارك الفكرة</h2>
-<p>ساعدنا في نشر الفكرة مع أصدقائك وعائلتك.</p>
+<h2 id="shareTitle">Share the Idea</h2>
+<p id="shareText">Help spread this idea with friends, family and communities around the world.</p>
+</section>
+
+<section class="notice">
+<h2 id="noticeTitle">Important Notice</h2>
+<p id="noticeText">No donations or payments are currently being accepted. Transparency and legal requirements must be established before any fundraising begins.</p>
 </section>
 </main>
+
 <footer>
 <p>50 Cents From Everyone © 2026</p>
-<p>مبادرة تعريفية تجريبية</p>
+<p id="footerText">A voluntary global idea.</p>
 </footer>
+
+<script>
+const translations={
+en:{
+slogan:"The future starts with an idea.",
+subtitle:"One idea, one world, and voluntary participation.",
+title:"50 Cents From Everyone",
+intro:"A global idea based on a voluntary contribution of 50 cents. Together, small contributions can make a big difference.",
+howTitle:"How Does It Work?",
+howText:"Every person can freely decide whether to support this idea. Participation is entirely voluntary.",
+goalTitle:"Our Vision",
+goalText:"To share a simple global idea built on cooperation, transparency, trust and solidarity.",
+shareTitle:"Share the Idea",
+shareText:"Help spread this idea with friends, family and communities around the world.",
+noticeTitle:"Important Notice",
+noticeText:"No donations or payments are currently being accepted. Transparency and legal requirements must be established before any fundraising begins.",
+footerText:"A voluntary global idea."
+},
+ar:{
+slogan:"المستقبل يبدأ بفكرة.",
+subtitle:"فكرة واحدة، عالم واحد، ومشاركة طوعية.",
+title:"50 سنتاً من الجميع",
+intro:"فكرة عالمية تقوم على مساهمة طوعية بقيمة 50 سنتاً. معاً يمكن للمساهمات الصغيرة أن تصنع فرقاً كبيراً.",
+howTitle:"كيف تعمل الفكرة؟",
+howText:"يمكن لكل شخص أن يقرر بحرية ما إذا كان يريد دعم هذه الفكرة. المشاركة طوعية بالكامل.",
+goalTitle:"رؤيتنا",
+goalText:"نشر فكرة عالمية بسيطة تقوم على التعاون والشفافية والثقة والتضامن.",
+shareTitle:"انشر الفكرة",
+shareText:"ساعدنا في نشر الفكرة بين الأصدقاء والعائلة والمجتمعات حول العالم.",
+noticeTitle:"تنبيه مهم",
+noticeText:"لا نقبل حالياً أي تبرعات أو مدفوعات. يجب توفير الشفافية والمتطلبات القانونية قبل بدء أي جمع للأموال.",
+footerText:"فكرة عالمية طوعية."
+},
+fr:{
+slogan:"L'avenir commence par une idée.",
+subtitle:"Une idée, un monde et une participation volontaire.",
+title:"50 centimes de chacun",
+intro:"Une idée mondiale basée sur une contribution volontaire de 50 centimes. Ensemble, de petites contributions peuvent faire une grande différence.",
+howTitle:"Comment ça marche ?",
+howText:"Chacun peut librement décider de soutenir cette idée. La participation est entièrement volontaire.",
+goalTitle:"Notre vision",
+goalText:"Partager une idée mondiale fondée sur la coopération, la transparence et la solidarité.",
+shareTitle:"Partager l'idée",
+shareText:"Aidez à diffuser cette idée auprès de vos amis et communautés.",
+noticeTitle:"Avis important",
+noticeText:"Aucun don ni paiement n'est actuellement accepté. Les exigences légales et la transparence doivent être établies avant toute collecte.",
+footerText:"Une idée mondiale volontaire."
+},
+de:{
+slogan:"Die Zukunft beginnt mit einer Idee.",
+subtitle:"Eine Idee, eine Welt und freiwillige Teilnahme.",
+title:"50 Cent von jedem",
+intro:"Eine globale Idee mit einem freiwilligen Beitrag von 50 Cent. Gemeinsam können kleine Beiträge einen großen Unterschied machen.",
+howTitle:"Wie funktioniert es?",
+howText:"Jeder kann frei entscheiden, ob er diese Idee unterstützen möchte. Die Teilnahme ist vollständig freiwillig.",
+goalTitle:"Unsere Vision",
+goalText:"Eine globale Idee zu verbreiten, die auf Zusammenarbeit, Transparenz und Vertrauen basiert.",
+shareTitle:"Die Idee teilen",
+shareText:"Helfen Sie, diese Idee weltweit zu verbreiten.",
+noticeTitle:"Wichtiger Hinweis",
+noticeText:"Derzeit werden keine Spenden oder Zahlungen angenommen. Rechtliche Voraussetzungen und Transparenz müssen vor jeder Sammlung sichergestellt werden.",
+footerText:"Eine freiwillige globale Idee."
+},
+tr:{
+slogan:"Gelecek bir fikirle başlar.",
+subtitle:"Tek fikir, tek dünya ve gönüllü katılım.",
+title:"Herkesten 50 Sent",
+intro:"50 sentlik gönüllü katkıya dayanan küresel bir fikir. Küçük katkılar birlikte büyük bir fark yaratabilir.",
+howTitle:"Nasıl Çalışır?",
+howText:"Herkes bu fikri destekleyip desteklemeyeceğine özgürce karar verebilir. Katılım tamamen gönüllüdür.",
+goalTitle:"Vizyonumuz",
+goalText:"İş birliği, şeffaflık ve güvene dayalı küresel bir fikri yaymak.",
+shareTitle:"Fikri Paylaş",
+shareText:"Bu fikri arkadaşlarınız ve dünyanın dört bir yanındaki topluluklarla paylaşın.",
+noticeTitle:"Önemli Bilgilendirme",
+noticeText:"Şu anda bağış veya ödeme kabul edilmemektedir. Para toplanmadan önce yasal koşullar ve şeffaflık sağlanmalıdır.",
+footerText:"Gönüllü küresel bir fikir."
+},
+es:{
+slogan:"El futuro comienza con una idea.",
+subtitle:"Una idea, un mundo y participación voluntaria.",
+title:"50 centavos de todos",
+intro:"Una idea global basada en una contribución voluntaria de 50 centavos. Juntos, pequeños aportes pueden marcar una gran diferencia.",
+howTitle:"¿Cómo funciona?",
+howText:"Cada persona puede decidir libremente si desea apoyar esta idea. La participación es totalmente voluntaria.",
+goalTitle:"Nuestra visión",
+goalText:"Compartir una idea global basada en la cooperación, la transparencia y la confianza.",
+shareTitle:"Comparte la idea",
+shareText:"Ayuda a difundir esta idea entre amigos y comunidades de todo el mundo.",
+noticeTitle:"Aviso importante",
+noticeText:"Actualmente no se aceptan donaciones ni pagos. La transparencia y los requisitos legales deben garantizarse antes de recaudar fondos.",
+footerText:"Una idea global voluntaria."
+}
+};
+
+function changeLanguage(){
+const lang=document.getElementById("language").value;
+const t=translations[lang];
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+Object.keys(t).forEach(key=>{
+const el=document.getElementById(key);
+if(el)el.textContent=t[key];
+});
+}
+</script>
 </body>
 </html>
